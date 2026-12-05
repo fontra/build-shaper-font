@@ -2,6 +2,5 @@
 /node_modules
 /pkg
 **/*.rs.bk
-Cargo.lock
 wasm-pack.log
 package-lock.json
