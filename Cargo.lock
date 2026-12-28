@@ -62,16 +62,16 @@ name = "build-shaper-font"
 version = "0.1.9"
 dependencies = [
  "console_error_panic_hook",
- "fea-rs",
+ "fea-rs 3.0.0",
  "fontbe",
- "fontdrasil",
+ "fontdrasil 2.0.0",
  "fontir",
  "serde",
  "serde-wasm-bindgen",
  "serde_bytes",
  "wasm-bindgen",
  "wasm-bindgen-test",
- "write-fonts",
+ "write-fonts 0.55.0",
 ]
 
 [[package]]
@@ -197,14 +197,30 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4d10f8ce806d43215c7a9dba16bc8625157046613a368219ab77a7ad6a80e40e"
 dependencies = [
  "ansi_term",
- "fontdrasil",
+ "fontdrasil 2.0.0",
  "indexmap",
  "log",
  "ordered-float",
  "smol_str",
  "thiserror",
  "tracing-subscriber",
- "write-fonts",
+ "write-fonts 0.55.0",
+]
+
+[[package]]
+name = "fea-rs"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eadfbe7eb367b30ed7e6c335b803af3a5ac7b50b2e6705e73e5afeba05c43896"
+dependencies = [
+ "ansi_term",
+ "fontdrasil 3.0.0",
+ "indexmap",
+ "log",
+ "ordered-float",
+ "smol_str",
+ "thiserror",
+ "write-fonts 0.56.0",
 ]
 
 [[package]]
@@ -236,8 +252,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d6f7f9c26f16a658bbf4c844553398087c4093a8ae6ca685a402d4ea057de945"
 dependencies = [
  "chrono",
- "fea-rs",
- "fontdrasil",
+ "fea-rs 2.0.0",
+ "fontdrasil 2.0.0",
  "fontir",
  "icu_properties",
  "indexmap",
@@ -249,7 +265,7 @@ dependencies = [
  "thiserror",
  "tinystr",
  "tracing",
- "write-fonts",
+ "write-fonts 0.55.0",
 ]
 
 [[package]]
@@ -267,7 +283,25 @@ dependencies = [
  "smol_str",
  "thiserror",
  "tinystr",
- "write-fonts",
+ "write-fonts 0.55.0",
+]
+
+[[package]]
+name = "fontdrasil"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d38eb0fd15707aa9dfbbdb33872d303ad9662f3f427186f71586927e5956e838"
+dependencies = [
+ "icu_properties",
+ "kurbo",
+ "log",
+ "ordered-float",
+ "serde",
+ "smallvec",
+ "smol_str",
+ "thiserror",
+ "tinystr",
+ "write-fonts 0.56.0",
 ]
 
 [[package]]
@@ -278,7 +312,7 @@ checksum = "ff4b6c7a015132e84201180e3b6ad8daa826e18c165496b19117fced47f582d2"
 dependencies = [
  "bitflags",
  "chrono",
- "fontdrasil",
+ "fontdrasil 2.0.0",
  "indexmap",
  "kurbo",
  "log",
@@ -289,7 +323,7 @@ dependencies = [
  "smol_str",
  "thiserror",
  "tracing",
- "write-fonts",
+ "write-fonts 0.55.0",
 ]
 
 [[package]]
@@ -644,6 +678,21 @@ name = "read-fonts"
 version = "0.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bdaa4fffe9ff3ca2c353fa9729792805b9b3e324695ff5a081f860612e81b330"
+dependencies = [
+ "bytemuck",
+ "foldhash",
+ "font-types",
+ "once_cell",
+ "serde",
+ "smallvec",
+ "yoke",
+]
+
+[[package]]
+name = "read-fonts"
+version = "0.47.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a39d2f8f681030a7bcbbcf3e8568775ac2393afd51401a2e2133ee89e3953897"
 dependencies = [
  "bytemuck",
  "foldhash",
@@ -1178,7 +1227,21 @@ dependencies = [
  "indexmap",
  "kurbo",
  "log",
- "read-fonts",
+ "read-fonts 0.46.0",
+ "serde",
+]
+
+[[package]]
+name = "write-fonts"
+version = "0.56.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "944049531d52f9002812ea9de23ec8aa4e9577a7bee6869a1d0f297c679817ea"
+dependencies = [
+ "font-types",
+ "indexmap",
+ "kurbo",
+ "log",
+ "read-fonts 0.47.0",
  "serde",
 ]
 
